@@ -1,0 +1,11 @@
+{
+  "name": "nodejs-install-task",
+  "version": "1.0.0",
+  "description": "Task 5: Node.js and npm setup check",
+  "main": "src/app.js",
+  "scripts": {
+    "check": "node src/hello.js",
+    "start": "node src/app.js"
+  },
+  "license": "ISC"
+}
